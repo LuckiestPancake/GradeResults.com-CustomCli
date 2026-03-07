@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "GradeResults Custom CLI Extension",
+  "version": "1.0",
+  "description": "Injects custom JS and CSS into GradeResults.com",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://*.graderesults.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.graderesults.com/*"],
+      "js": ["scripts/loader.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["js/*", "css/*"],
+      "matches": ["*://*.graderesults.com/*"]
+    }
+  ]
+}

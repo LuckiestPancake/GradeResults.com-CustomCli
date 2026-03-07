@@ -1,0 +1,38 @@
+/**
+ * Custom CSS for GradeResults.com
+ * ---------------------------------
+ * Add any CSS overrides here.
+ */
+
+/* Example: Change the background of the body */
+body {
+  /* Example styles - modify as needed */
+  background-color: black !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+}
+
+/* Example: Styling links to stand out more */
+a {
+  /* color: #0056b3 !important; */
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Example: Add a custom indicator that the CLI extension is active */
+body::after {
+  content: "GradeResults-CLI Enabled";
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  pointer-events: none;
+  z-index: 9999;
+}
